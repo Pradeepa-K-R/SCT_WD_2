@@ -2,6 +2,10 @@
 
 Browser calculator with arithmetic, percentages, keyboard controls and light/dark theme. Enter calculates, Escape clears, and Backspace deletes. Percent divides the preceding number by 100.
 
+## Live demo
+
+[Open the working demo](https://pradeepa-kr-project-demos.movingtarragon128.chatgpt.site/calculator/index.html)
+
 ## Technologies
 
 HTML, CSS and vanilla JavaScript.
@@ -12,4 +16,4 @@ Clone the repository and open `index.html` in a modern browser, or serve the roo
 
 ## Deployment
 
-Static website; no backend required. GitHub Pages can host the root of the `main` branch. A live demo link will be added after publication is verified.
+Static website; no backend required. GitHub Pages can host the root of the `main` branch. The live demo is hosted on Pradeepa's public project demo hub.
